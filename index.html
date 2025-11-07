@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI-Driven Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="constellation" aria-hidden="true"></canvas>
+  <div class="page-grid">
+    <header class="site-header">
+      <a href="#top" class="logo">dev<span>↻</span>ai</a>
+      <nav class="site-nav">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+          <span></span><span></span>
+        </button>
+        <ul id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-content">
+          <p class="subtitle">AI-Accelerated Engineering</p>
+          <h1>Ship faster with precision, creativity, and intelligent tooling.</h1>
+          <p class="description">
+            I architect experiences that merge human-centric design with automation. Through curated AI systems,
+            I iterate faster, validate sooner, and deliver production-grade software that feels inevitable.
+          </p>
+          <div class="cta-group">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn ghost" href="#process">Workflow</a>
+          </div>
+        </div>
+        <div class="hero-glow" aria-hidden="true"></div>
+      </section>
+
+      <section id="about" class="panel">
+        <div class="panel-header">
+          <h2>Signal Over Noise</h2>
+          <p>Minimal latency between idea and impact.</p>
+        </div>
+        <div class="panel-body">
+          <article>
+            <h3>Strategic Builder</h3>
+            <p>
+              I blend product intuition with technical precision, using AI copilots for research, ideation,
+              and code generation. The result: accelerated cycles that keep users at the center.
+            </p>
+          </article>
+          <article>
+            <h3>Curated AI Stack</h3>
+            <p>
+              Modular workflows powered by GPT-5, Claude, and bespoke fine-tunes. Automated QA, visual diffing,
+              and semantic search keep quality high while shrinking turnaround time.
+            </p>
+          </article>
+          <article>
+            <h3>Delivery Mindset</h3>
+            <p>
+              From zero to deploy, I own the pipeline. Edge deployments on Vercel, analytics-driven insights,
+              and continuous improvement loops ensure every release is refined.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="process" class="panel">
+        <div class="panel-header">
+          <h2>Augmented Workflow</h2>
+          <p>Human creativity amplified by intelligent systems.</p>
+        </div>
+        <div class="process-grid">
+          <div class="process-card">
+            <span class="step-index">01</span>
+            <h3>Discovery Sprint</h3>
+            <p>
+              AI-powered research and synthesis compress weeks of exploration into hours. Insights inform
+              product direction and surface hidden opportunities fast.
+            </p>
+          </div>
+          <div class="process-card">
+            <span class="step-index">02</span>
+            <h3>Design Intelligence</h3>
+            <p>
+              Generative prototypes + manual polish. I validate flows with targeted user tests while AI audits
+              accessibility, semantics, and microcopy clarity.
+            </p>
+          </div>
+          <div class="process-card">
+            <span class="step-index">03</span>
+            <h3>Autonomous Build</h3>
+            <p>
+              Multi-agent workflows write boilerplate, synthesize tests, and refactor. I guide architecture,
+              enforce standards, and focus on the pieces that matter.
+            </p>
+          </div>
+          <div class="process-card">
+            <span class="step-index">04</span>
+            <h3>Launch & Learn</h3>
+            <p>
+              Continuous delivery pushes to Vercel, while observability bots monitor performance, UX friction,
+              and conversion signals for rapid iteration.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="panel">
+        <div class="panel-header">
+          <h2>Featured Builds</h2>
+          <p>Select projects engineered with AI leverage.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="card-header">
+              <h3>Atlas Ops Dashboard</h3>
+              <span>Realtime Analytics</span>
+            </div>
+            <p>
+              AI-assisted data modeling and automated QA delivered a mission-critical dashboard for 120k events/min.
+              Adaptive visualizations translate signal into strategy.
+            </p>
+            <ul>
+              <li>Next.js, Edge Functions</li>
+              <li>GPT-4o Agents</li>
+              <li>Temporal Workflows</li>
+            </ul>
+          </article>
+          <article class="project-card">
+            <div class="card-header">
+              <h3>Pulse UX Lab</h3>
+              <span>Product Experimentation</span>
+            </div>
+            <p>
+              Multi-agent orchestration runs usability studies overnight. Synthesized insights feed directly
+              into sprint planning with quantifiable impact metrics.
+            </p>
+            <ul>
+              <li>React, Supabase</li>
+              <li>Claude 3 Opus</li>
+              <li>AI Test Harness</li>
+            </ul>
+          </article>
+          <article class="project-card">
+            <div class="card-header">
+              <h3>Spectra Launchpad</h3>
+              <span>Startup Studio</span>
+            </div>
+            <p>
+              A rapid launch platform with templated infra, branding, and go-to-market assets generated via AI.
+              Teams ship an MVP in days, not months.
+            </p>
+            <ul>
+              <li>Vercel, PlanetScale</li>
+              <li>Custom GPT Agents</li>
+              <li>Notion API</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="panel contact">
+        <div class="panel-header">
+          <h2>Let’s Build</h2>
+          <p>Send the brief, I’ll handle the velocity.</p>
+        </div>
+        <form class="contact-card" action="https://formspree.io/f/moqozawb" method="POST">
+          <div class="field-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="field-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="field-group">
+            <label for="message">Project Details</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn primary full">Launch Collaboration</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> AI-Driven Developer. Crafted with intention & automation.</p>
+      <div class="socials">
+        <a href="https://github.com/" aria-label="GitHub" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/" aria-label="LinkedIn" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:hello@example.com" aria-label="Email">Email</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
